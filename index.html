@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SupportDesk AI — a sample technical support experience powered by TensorPass AI Connect.">
+  <title>SupportDesk AI | Technical Support</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Replace YOUR_TENSORPASS_SITE_KEY with the site key from your TensorPass account. -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+    data-site-key="YOUR_TENSORPASS_SITE_KEY"
+    defer>
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SupportDesk AI home"><span class="brand-mark">S</span> SupportDesk AI</a>
+    <span class="status"><span class="status-dot"></span> Support experience demo</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">TECHNICAL SUPPORT, MADE SIMPLER</p>
+      <h1>How can we help<br><span>you today?</span></h1>
+      <p class="intro">Explore common support topics or open the AI Connect chat to ask a question in your own words.</p>
+      <a class="primary-link" href="#topics">Explore support topics <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="topics" id="topics">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">HELP CENTRE</p>
+          <h2>Popular support topics</h2>
+        </div>
+        <p class="section-note">Sample topics for this project</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card"><div class="topic-icon">↗</div><h3>Microsoft 365 sign-in</h3><p>General guidance for account access and common sign-in problems.</p></article>
+        <article class="topic-card"><div class="topic-icon">✉</div><h3>Outlook & Exchange</h3><p>Help with mailbox access, email delivery and Outlook setup.</p></article>
+        <article class="topic-card"><div class="topic-icon">◎</div><h3>Microsoft Teams</h3><p>Basic guidance for meetings, audio, collaboration and Teams access.</p></article>
+        <article class="topic-card"><div class="topic-icon">▤</div><h3>SharePoint & OneDrive</h3><p>Understand file access, sharing and common sync questions.</p></article>
+        <article class="topic-card"><div class="topic-icon">⌑</div><h3>Multi-factor authentication</h3><p>General help with verification prompts and authentication setup.</p></article>
+        <article class="topic-card"><div class="topic-icon">?</div><h3>Other technical issues</h3><p>Describe the issue clearly and get guidance on sensible next steps.</p></article>
+      </div>
+    </section>
+
+    <section class="chat-callout">
+      <div><p class="eyebrow">AI-POWERED ASSISTANCE</p><h2>Need help with something else?</h2><p>Use the AI Connect chat to ask a support question. Connect a knowledge source to provide answers grounded in your organisation's approved support content.</p></div>
+      <span class="chat-symbol">✦</span>
+    </section>
+  </main>
+
+  <footer><span>SupportDesk AI</span><span>Demo project by Daniel Ogunyemi · Powered by TensorPass AI Connect integration</span></footer>
+
+  <!-- AI Connect chat widget. The system instruction sets the support assistant's role.
+       Add an MCP endpoint only after you have configured a real, reachable MCP server. -->
+  <aiconnect-chat
+    variant="popup"
+    system="You are SupportDesk AI, a careful and friendly technical support assistant. Help users understand common Microsoft 365 issues involving Outlook, Exchange Online, Teams, SharePoint, OneDrive, sign-in and multi-factor authentication. Ask concise clarifying questions when needed. Give safe, step-by-step general guidance, never claim to have accessed or changed an account, and never invent organisation-specific policies. If you do not have enough information or a verified knowledge source, say so and recommend contacting the organisation's IT support team.">
+  </aiconnect-chat>
+</body>
+</html>
